@@ -10,7 +10,7 @@ let db;
 const connectDB = async () => {
   try {
     await client.connect();
-    db = client.db("stock_market");
+    db = client.db("subscription");
     console.log("Database connected successfully to stock_market");
   } catch (error) {
     console.error("Database connection failed", error);
